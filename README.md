@@ -1,4 +1,4 @@
-Hey, I'm Leela, I'm a Software Engineer at PamTen and a Computer Science graduate from Penn State University. I have experience building cloud-based data pipelines, backend automation, and AI-powered solutions.
+Hey, I'm Leela, a Software Engineer at PamTen and a Computer Science graduate from Penn State University. I have experience building cloud-based data pipelines, backend automation, and AI-powered solutions.
 
 I'm passionate about solving real-world problems through software engineering, applied AI, and scalable systems.
 
